@@ -1,0 +1,1 @@
+signal_id,signal_type,trigger_instrument,target_instrument,market,target_session_date,trigger_time,data_as_of,source,rule_version,ruleset_version,direction,trigger_evidence,entry_level,horizon_end,evaluated_at,evaluation_source,outcome_evidence,result,invalid_reason
